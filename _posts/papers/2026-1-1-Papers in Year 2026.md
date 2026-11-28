@@ -7,6 +7,7 @@ author: Chengxi Zhang
 comments: true
 ---
 <ol>
+<li>C Zhang, Z Qiao, D Xu, J Wu, R Varatharajoo. Analytical Compensation for Phase-Preserving RAAN Correction of LEO Mega-Constellations. <b>Aerospace Science and Technology</b></li>
 <li>C Xu, C Zhang, X Lian, H Gong, C Yue, J Wang. Passive Safety for Perturbed Spacecraft Swarms: A Maintenance Planning Framework via Sequential Network Reconfiguration. <b>Aerospace Science and Technology</b> 180, 113747</li>
 <li>S Ma, D Xu, C Zhang, F Xu, S Liu, W Hua. A data-aware adaptive gating framework for cross-protocol state-of-health estimation of electric vehicle lithium-ion batteries. <b>Journal of Energy Storage</b></li>
 <li>Y Zhou, C Yuan, L Zhao, C Zhang. Orbital Stability and Formation Flying Control of a Superconducting-Loop Solar Sail Under Combined Solar Radiation Pressure and Solar Wind Forces. <b>Aerospace</b> 13 (11), 1056</li>
