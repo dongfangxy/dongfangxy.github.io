@@ -44,8 +44,8 @@
   }
   .header-in { display: flex; align-items: center; justify-content: space-between; gap: 30px; padding-top: 12px; }
   .logo { display: flex; align-items: center; gap: 18px; }
-  .logo-cn { color: #fff; font-family: "STZhongsong", "SimSun", serif; font-size: 34px; letter-spacing: .12em; line-height: 1.1; }
-  .logo-sub { color: #b9d0e8; font-size: 13px; letter-spacing: .08em; margin-top: 2px; }
+  .logo-cn { color: #fff; font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans SC", sans-serif; font-size: 22px; font-weight: 600; letter-spacing: .06em; line-height: 1.25; }
+  .logo-sub { color: #b9d0e8; font-size: 12px; letter-spacing: .1em; margin-top: 4px; }
   .header-right { text-align: right; color: #d6e4f2; font-size: 12px; }
   .header-right .post { color: #fff; font-size: 15px; letter-spacing: .06em; }
   .header-right .post span { color: #9dc0e2; margin-left: 8px; font-size: 12px; }
@@ -293,6 +293,7 @@
     .header { height: auto; padding-bottom: 16px; }
     .header-in { flex-direction: column; align-items: flex-start; }
     .header-right { text-align: left; }
+    .logo-cn { font-size: 19px; letter-spacing: .04em; }
     .nav { flex-wrap: wrap; }
     .nav a { padding: 0 18px; font-size: 15px; }
     .ibanner { height: 240px; }
@@ -305,6 +306,12 @@
     .intro-in { flex-direction: column; }
     .intro-photo { width: 100%; display: flex; gap: 12px; align-items: flex-end; }
     .footer-in { flex-direction: column; gap: 8px; }
+  }
+
+  @media (max-width: 640px) {
+    .logo-cn { font-size: 17px; letter-spacing: .02em; }
+    .logo-sub { font-size: 11px; letter-spacing: .04em; }
+    .header-right .post { font-size: 14px; }
   }
 </style>
 </head>
@@ -324,12 +331,12 @@
   <div class="w1200 header-in">
     <div class="logo">
       <div>
-        <div class="logo-cn">张承玺</div>
-        <div class="logo-sub">航天器系统与空间机器人</div>
+        <div class="logo-cn">航天器系统与空间机器人团队</div>
+        <div class="logo-sub">Spacecraft Systems and Space Robotics Team</div>
       </div>
     </div>
     <div class="header-right">
-      <div class="post">副教授 · 博士生导师</div>
+      <div class="post">张承玺<span>副教授 · 博士生导师</span></div>
       <div class="quick">
         <a href="https://scholar.google.com/citations?user=oHzlz50AAAAJ&amp;hl" target="_blank" rel="noopener">Google Scholar</a>
         <a href="https://orcid.org/0000-0002-3130-6497" target="_blank" rel="noopener">ORCID</a>
