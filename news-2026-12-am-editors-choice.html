@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0e497f">
+<title>Self-Learning Control for Multi-Agent Consensus 获 AppliedMath 编辑推荐 | 张承玺课题组</title>
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/news.css">
+
+</head>
+<body id="top">
+<a class="skip-link" href="#main-content">跳到主要内容</a>
+
+<div class="topline">
+  <div class="w1200">
+    <div>航天器系统与空间机器人团队</div>
+    <div class="links">
+      <a href="index.html#contact">联系我们</a>
+      <a href="https://dongfangxy.github.io/legacy/" target="_blank" rel="noopener">旧版主页 / English</a>
+    </div>
+  </div>
+</div>
+
+<header class="header">
+  <div class="w1200 header-in">
+    <a class="logo" href="index.html" aria-label="航天器系统与空间机器人团队首页">
+      <div>
+        <div class="logo-cn">航天器系统与空间机器人团队</div>
+        <div class="logo-sub">Spacecraft Systems and Space Robotics Team</div>
+      </div>
+    </a>
+    <div class="header-right">
+      <div class="post">张承玺<span>副教授 · 博士生导师</span></div>
+      <div class="quick">
+        <a href="https://scholar.google.com/citations?user=oHzlz50AAAAJ&amp;hl" target="_blank" rel="noopener">Google Scholar</a>
+        <a href="https://orcid.org/0000-0002-3130-6497" target="_blank" rel="noopener">ORCID</a>
+        <a href="mailto:cxzhang@jiangnan.edu.cn">邮箱</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="i-menu">
+  <div class="w1200 nav-wrap">
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+      <span>网站导航</span><span class="nav-toggle-icon" aria-hidden="true">☰</span>
+    </button>
+    <nav aria-label="主导航">
+      <ul class="nav" id="primary-nav">
+        <li><a href="index.html">首页</a></li>
+        <li><a href="index.html#about">个人简介</a></li>
+        <li><a href="index.html#research">研究方向</a></li>
+        <li><a href="papers.html">论文发表</a></li>
+        <li><a href="index.html#projects">科研项目</a></li>
+        <li><a href="index.html#honors">荣誉与任职</a></li>
+        <li><a href="index.html#teaching">教学与团队</a></li>
+        <li><a href="index.html#contact">联系方式</a></li>
+      </ul>
+    </nav>
+  </div>
+</div>
+
+<main id="main-content" tabindex="-1">
+<div class="crumb">
+  <div class="w1200">当前位置：<a href="index.html">首页</a> &gt; <a href="index.html#news">课题组新闻</a> &gt; <span>AppliedMath 编辑推荐文章</span></div>
+</div>
+
+<div class="main">
+  <div class="w1200">
+    <div class="news-wrap">
+                  <article>
+        <div class="news-head">
+          <h1>张承玺：论文 Self-Learning Control for Multi-Agent Consensus 获 <em>AppliedMath</em> 编辑推荐（Editor's Choice）</h1>
+          <div class="news-meta"><b>2026-12</b>AppliedMath 2026, 6(3), 37　｜　MDPI 编辑推荐文章（Editor's Choice Articles）</div>
+        </div>
+
+        <p class="news-lead">课题组论文 Self-Learning Control for Multi-Agent Consensus 被 <em>AppliedMath</em> 编辑部选为编辑推荐文章（Editor's Choice），并于 2026 年 12 月获发出版证书。证书由主编 Takayuki Hibi 教授签署，表彰该文作为「interesting contribution by the editor」。论文为张承玺独立作者成果，2026 年 3 月 3 日正式发表于 <em>AppliedMath</em> 第 6 卷第 3 期第 37 篇。</p>
+
+        <figure class="news-figure">
+          <img loading="lazy" decoding="async" width="1100" height="779" src="assets/news-am-editors-choice.jpg" alt="AppliedMath 编辑推荐文章出版证书，Self-Learning Control for Multi-Agent Consensus">
+          <figcaption>图 1　<em>AppliedMath</em> 编辑推荐文章出版证书（Certificate of Publication, Editor's Choice Articles），2026 年 12 月于 Basel 签发。</figcaption>
+        </figure>
+
+        <div class="news-body">
+          <h2>研究内容：直接复用历史控制信息加速一致性</h2>
+          <p>论文研究带外部扰动的线性多智能体系统一致性问题。作者把上一时刻的控制量直接引入当前控制律，构造出轻量化的自学习一致性控制器 <em>u</em><sub>i</sub>(<em>t</em>) = <em>k</em><sub>1</sub><em>u</em><sub>i</sub>(<em>t</em>−τ) + <em>k</em><sub>2</sub><em>s</em><sub>i</sub>(<em>t</em>)，其中 <em>k</em><sub>1</sub> 为学习强度、τ 为学习间隔。与重新设计复杂观测器或自适应律相比，该结构只增加一个历史控制项，计算与存储开销很小，适合算力受限的多智能体平台。</p>
+          <p>基于 Lyapunov 方法，论文证明了有界扰动下一致性误差的一致最终有界性，并给出学习强度、学习间隔与饱和环节的调参建议。论文同时公开了完整版本的源代码。</p>
+
+          <h2>仿真结果：稳态平均不一致量降低约 89%</h2>
+          <ul>
+            <li>6 个智能体、无向通信拓扑的仿真中，自学习控制的状态轨迹在过渡过程中更紧密，接近同步收敛；对比的非学习基线在末段仍有明显分散。</li>
+            <li>稳态阶段平均不一致量由 0.2703 降至 0.0297，降低约 89%；最大稳态不一致量由 0.3831 降至 0.0403，相差约一个数量级。</li>
+            <li>不一致量的方差由 4.81×10⁻³ 降至 4.58×10⁻⁵，降低约两个数量级，说明抗扰能力与协同一致性更好。</li>
+            <li>更快的收敛并未带来持续的高幅值控制：短暂过渡后各通道控制量回落到与基线相当或更低的水平，历史控制项主要改善早期动态过程。</li>
+          </ul>
+
+          <figure class="news-figure">
+            <img loading="lazy" decoding="async" width="1000" height="958" src="assets/news-am-trajectories.jpg" alt="自学习控制与基线的智能体状态轨迹对比">
+            <figcaption>图 2　智能体状态轨迹：上图为自学习控制，下图为非学习基线。局部放大显示在最后 20% 时段，自学习控制的各智能体轨迹几乎重合，而基线仍有明显间隔。</figcaption>
+          </figure>
+
+          <figure class="news-figure">
+            <img loading="lazy" decoding="async" width="1000" height="970" src="assets/news-am-disagreement.jpg" alt="自学习控制与基线的不一致范数随时间变化">
+            <figcaption>图 3　不一致范数 ‖s(t)‖ 对比：自学习曲线衰减更快，过渡后基本保持在零附近；基线衰减较慢并存在残余波动。</figcaption>
+          </figure>
+
+          <h2>论文信息</h2>
+          <div class="news-kv">
+            <div><dt>期刊</dt><dd><em>AppliedMath</em> 2026, 6(3), 37（Section: Computational and Numerical Mathematics）</dd></div>
+            <div><dt>DOI</dt><dd><a href="https://doi.org/10.3390/appliedmath6030037" target="_blank" rel="noopener">10.3390/appliedmath6030037</a></dd></div>
+            <div><dt>作者</dt><dd>Chengxi Zhang（独立作者）</dd></div>
+            <div><dt>时间</dt><dd>收稿 2025-10-08　修回 2026-02-05　接收 2026-02-24　发表 2026-03-03</dd></div>
+            <div><dt>荣誉</dt><dd>Editor's Choice Articles（编辑推荐）；证书签发：2026 年 12 月，Basel</dd></div>
+          </div>
+
+          <h2>基金信息</h2>
+          <div class="news-kv">
+            <div><dt>资助</dt><dd>Supported by the National Natural Science Foundation of China (No. 62573211).</dd></div>
+          </div>
+
+          <a class="news-back" href="index.html#news">« 返回课题组新闻</a>
+        </div>
+      </article>
+
+                  <aside class="research-side">
+        <h3>相关方向</h3>
+        <ul>
+          <li>多智能体协同一致性</li>
+          <li>自学习控制</li>
+          <li>分布式控制与抗扰</li>
+        </ul>
+        <h3 style="margin-top:20px">其他新闻</h3>
+        <ul>
+          <li><a href="news-2026-11-raan-analytical-compensation.html">2026-11　保相位的巨型星座 RAAN 修正解析补偿发表于 AST</a></li>
+          <li><a href="news-2026-11-tiv-csv.html">2026-11　载人深潜器多重不确定性下的有限时间控制发表于 IEEE TIV</a></li>
+          <li><a href="news-2026-10-battery-rul.html">2026-10　多尺度时序学习的锂电池剩余寿命预测发表于 MFC</a></li>
+          <li><a href="news-2026-10-dehazing.html">2026-10　无人机视频轻量化去雾方法被 AEAT 接收</a></li>
+          <li><a href="news-2026-09-pose-uncertainty.html">2026-09　不确定性感知的单目航天器位姿估计被 Aerospace Systems 接收</a></li>
+          <li><a href="news-2026-07-megaconstellation-coordination.html">2026-07　巨型星座层级协同的构型维持优化发表于 IEEE TAES</a></li>
+          <li><a href="news-2026-05-fwav-selflearning.html">2026-05　变学习强度扑翼飞行器自学习控制发表于 自动化学报</a></li>
+          <li><a href="news-2025-12-configuration-maintenance.html">2025-12　多星构型维持的共相位与控制优化</a></li>
+          <li><a href="news-2025-08-megaconstellation-clustering.html">2025-08　兼顾能耗与簇规模的巨型星座分簇策略</a></li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</div>
+
+</main>
+
+<footer class="footer">
+  <div class="w1200 footer-in">
+    <div>
+      <h2 class="footer-title">航天器系统与空间机器人</h2>
+      <p>江苏省无锡市蠡湖大道 1800 号 · 214122</p>
+    </div>
+    <div>
+      <h2 class="footer-title">快速链接</h2>
+      <ul>
+        <li><a href="index.html">研究组主页</a></li>
+        <li><a href="https://dongfangxy.github.io/legacy/" target="_blank" rel="noopener">旧版主页（English Homepage）</a></li>
+        <li><a href="https://scholar.google.com/citations?user=oHzlz50AAAAJ&amp;hl" target="_blank" rel="noopener">Google Scholar</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2 class="footer-title">联系</h2>
+      <p><a href="mailto:cxzhang@jiangnan.edu.cn">cxzhang@jiangnan.edu.cn</a></p>
+      <p><a href="mailto:dongfangxy@163.com">dongfangxy@163.com</a></p>
+    </div>
+  </div>
+  <div class="copyright">Copyright © 航天器系统与空间机器人</div>
+</footer>
+
+<script src="assets/site.js" defer></script>
+</body>
+</html>
+
+</html>
+
