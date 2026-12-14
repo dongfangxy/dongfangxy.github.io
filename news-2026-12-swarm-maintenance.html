@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0e497f">
+<title>徐丞隆：低机动频率的卫星群扰动感知维持策略发表于 Acta Astronautica | 张承玺课题组</title>
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/news.css">
+
+</head>
+<body id="top">
+<a class="skip-link" href="#main-content">跳到主要内容</a>
+
+<div class="topline">
+  <div class="w1200">
+    <div>航天器系统与空间机器人团队</div>
+    <div class="links">
+      <a href="index.html#contact">联系我们</a>
+      <a href="https://dongfangxy.github.io/legacy/" target="_blank" rel="noopener">旧版主页 / English</a>
+    </div>
+  </div>
+</div>
+
+<header class="header">
+  <div class="w1200 header-in">
+    <a class="logo" href="index.html" aria-label="航天器系统与空间机器人团队首页">
+      <div>
+        <div class="logo-cn">航天器系统与空间机器人团队</div>
+        <div class="logo-sub">Spacecraft Systems and Space Robotics Team</div>
+      </div>
+    </a>
+    <div class="header-right">
+      <div class="post">张承玺<span>副教授 · 博士生导师</span></div>
+      <div class="quick">
+        <a href="https://scholar.google.com/citations?user=oHzlz50AAAAJ&amp;hl" target="_blank" rel="noopener">Google Scholar</a>
+        <a href="https://orcid.org/0000-0002-3130-6497" target="_blank" rel="noopener">ORCID</a>
+        <a href="mailto:cxzhang@jiangnan.edu.cn">邮箱</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="i-menu">
+  <div class="w1200 nav-wrap">
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+      <span>网站导航</span><span class="nav-toggle-icon" aria-hidden="true">☰</span>
+    </button>
+    <nav aria-label="主导航">
+      <ul class="nav" id="primary-nav">
+        <li><a href="index.html">首页</a></li>
+        <li><a href="index.html#about">个人简介</a></li>
+        <li><a href="index.html#research">研究方向</a></li>
+        <li><a href="papers.html">论文发表</a></li>
+        <li><a href="index.html#projects">科研项目</a></li>
+        <li><a href="index.html#honors">荣誉与任职</a></li>
+        <li><a href="index.html#teaching">教学与团队</a></li>
+        <li><a href="index.html#contact">联系方式</a></li>
+      </ul>
+    </nav>
+  </div>
+</div>
+
+<main id="main-content" tabindex="-1">
+<div class="crumb">
+  <div class="w1200">当前位置：<a href="index.html">首页</a> &gt; <a href="index.html#news">课题组新闻</a> &gt; <span>低机动频率的卫星群扰动感知维持</span></div>
+</div>
+
+<div class="main">
+  <div class="w1200">
+    <div class="news-wrap">
+                        <article>
+        <div class="news-head">
+          <h1>徐丞隆：低机动频率的卫星群扰动感知维持策略发表于 <em>Acta Astronautica</em></h1>
+          <div class="news-meta"><b>2026-12</b>徐丞隆（第一作者，中山大学）　｜　张承玺（参与作者）　｜　王继河教授（通讯作者，中山大学）</div>
+        </div>
+
+        <p class="news-lead">王继河教授课题组的研究成果 Perturbation-aware maintenance scheme for satellite swarms with reduced maneuver frequency 在线发表于 <em>Acta Astronautica</em>（2027, 252: 913–926，2026 年 12 月 11 日上线）。徐丞隆为第一作者，张承玺为参与作者，王继河教授为通讯作者。论文放宽固定星间基线与刚性相对几何的约束，用短时机动换取长时间无控安全漂移，把卫星群的维持次数压下来，为载荷留出更长的稳定工作窗口。</p>
+
+        <figure class="news-figure">
+          <img loading="lazy" decoding="async" width="1100" height="870" src="assets/news-xu-framework.jpg" alt="扰动感知的卫星群维持框架：短期维持、长期维持与碰撞规避重构型执行">
+          <figcaption>图 1　总体框架。上层为构型规划：短期方案以扰动预测势场给出热启动、再用 SQP 精化；长期方案由安全构型库与双向搜索生成转移序列；下层为执行层，用 SCvx* 完成无碰撞重构型，并通过半长轴调整实施面内控制。</figcaption>
+        </figure>
+
+        <div class="news-body">
+          <h2>思路：把机动集中起来，让卫星群“漂得安全”</h2>
+          <p>J2 项与大气阻力会持续改变卫星的相对轨道要素，若始终维持刚性几何，就需要频繁小机动。论文不再要求固定基线，而是先预测扰动下的相对运动，把若干次维持动作合并成“机动—漂移”弧段：每次机动后，卫星群沿设计好的自然轨迹漂移，在下次机动前始终满足最小间距与边界约束。</p>
+          <p>作者区分了两类维持时域，并给出两条设计原则：短期以初次安全捕获的燃料代价最小为目标，尽快把初始星群带入安全漂移通道；长期则把星群演化规律嵌入转移循环，用预先设计的切换序列降低全程燃料消耗。两类方案都在“控制次数最少”的前提下，统一优化从初始安全捕获到长期维持的总燃料成本。</p>
+
+          <h2>结果：20 星、12800 个轨道周期验证</h2>
+          <ul>
+            <li>短期方案在 500 个轨道周期内完成安全捕获与边界维持，星间最小距离始终高于 25 m 安全边界；重构型阶段与自然漂移阶段交替出现。</li>
+            <li>两年（12800 个轨道周期）仿真：短期方案最低日均燃料消耗为 0.0130 m/s/day，长期方案渐近收敛到约 0.0225 m/s/day；两条曲线在第 3173 个轨道周期附近交叉（0.0233 m/s/day），此后长期方案更省。</li>
+            <li>主动机动弧段占任务时长的比例：短期方案 8.645%，长期方案仅 2.030%；相应的平均机动间隔指标（MQI）分别为 3.3 天和 14.9 天。</li>
+            <li>累计脉冲次数上，长期方案远低于短期方案，说明其主要收益来自减少维持频次，而不只是降低单次推力。</li>
+          </ul>
+
+          <figure class="news-figure">
+            <img loading="lazy" decoding="async" width="1000" height="1109" src="assets/news-xu-shortterm.jpg" alt="短期维持方案 500 个轨道周期的星间距离、相对偏心率轨迹与机动时刻">
+            <figcaption>图 2　短期方案 500 个轨道周期结果：(a) 星间相对距离的最大值、最小值与星群空间范围，红线始终位于 25 m 安全边界之上；(b) 相对偏心率平面上的起点、目标点与漂移路径；(c) 最近接近轨迹与 25 m 安全禁区；(d) 安全捕获与边界保持机动的卫星编号及 Δv 幅值。</figcaption>
+          </figure>
+
+          <figure class="news-figure">
+            <img loading="lazy" decoding="async" width="1100" height="871" src="assets/news-xu-longterm.jpg" alt="12800 个轨道周期内短期与长期方案的日均燃料、累计脉冲、机动弧段占比与机动间隔对比">
+            <figcaption>图 3　12800 个轨道周期的长期对比：(a) 日均 Δv；(b) 平均累计脉冲数；(c) 总控制弧段占比（TCDC），短期 8.645%、长期 2.030%；(d) 平均机动间隔 MQI，短期 3.3 天、长期 14.9 天。</figcaption>
+          </figure>
+
+          <h2>论文信息</h2>
+          <div class="news-kv">
+            <div><dt>期刊</dt><dd><em>Acta Astronautica</em> 252 (2027) 913–926</dd></div>
+            <div><dt>DOI</dt><dd><a href="https://doi.org/10.1016/j.actaastro.2026.12.002" target="_blank" rel="noopener">10.1016/j.actaastro.2026.12.002</a></dd></div>
+            <div><dt>作者</dt><dd>Chenglong Xu, Chengxi Zhang, Jihe Wang</dd></div>
+            <div><dt>单位</dt><dd>中山大学航空航天学院（王继河教授课题组）；江南大学物联网工程学院</dd></div>
+            <div><dt>时间</dt><dd>收稿 2026-06-19　修回 2026-11-03　接收 2026-12-03　在线 2026-12-11</dd></div>
+          </div>
+
+          <h2>基金信息</h2>
+          <div class="news-kv">
+            <div><dt>资助</dt><dd>This work was supported by the General Program of the National Natural Science Foundation of China (Grant No. 52572466) and the Shenzhen Science and Technology Program (Grant No. KJZD20240903103701003).</dd></div>
+          </div>
+
+          <a class="news-back" href="index.html#news">« 返回课题组新闻</a>
+        </div>
+      </article>
+
+                        <aside class="research-side">
+        <h3>相关方向</h3>
+        <ul>
+          <li>卫星群构型维持</li>
+          <li>碰撞规避与安全边界</li>
+          <li>相对轨道要素与扰动利用</li>
+        </ul>
+        <h3 style="margin-top:20px">其他新闻</h3>
+        <ul>
+          <li><a href="news-2026-12-am-editors-choice.html">2026-12　Self-Learning Control for Multi-Agent Consensus 获 AppliedMath 编辑推荐</a></li>
+          <li><a href="news-2026-11-raan-analytical-compensation.html">2026-11　保相位的巨型星座 RAAN 修正解析补偿发表于 AST</a></li>
+          <li><a href="news-2026-11-tiv-csv.html">2026-11　载人深潜器多重不确定性下的有限时间控制发表于 IEEE TIV</a></li>
+          <li><a href="news-2026-10-battery-rul.html">2026-10　多尺度时序学习的锂电池剩余寿命预测发表于 MFC</a></li>
+          <li><a href="news-2026-10-dehazing.html">2026-10　无人机视频轻量化去雾方法被 AEAT 接收</a></li>
+          <li><a href="news-2026-09-pose-uncertainty.html">2026-09　不确定性感知的单目航天器位姿估计被 Aerospace Systems 接收</a></li>
+          <li><a href="news-2026-07-megaconstellation-coordination.html">2026-07　巨型星座层级协同的构型维持优化发表于 IEEE TAES</a></li>
+          <li><a href="news-2026-05-fwav-selflearning.html">2026-05　变学习强度扑翼飞行器自学习控制发表于 自动化学报</a></li>
+          <li><a href="news-2025-12-configuration-maintenance.html">2025-12　多星构型维持的共相位与控制优化</a></li>
+          <li><a href="news-2025-08-megaconstellation-clustering.html">2025-08　兼顾能耗与簇规模的巨型星座分簇策略</a></li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</div>
+
+</main>
+
+<footer class="footer">
+  <div class="w1200 footer-in">
+    <div>
+      <h2 class="footer-title">航天器系统与空间机器人</h2>
+      <p>江苏省无锡市蠡湖大道 1800 号 · 214122</p>
+    </div>
+    <div>
+      <h2 class="footer-title">快速链接</h2>
+      <ul>
+        <li><a href="index.html">研究组主页</a></li>
+        <li><a href="https://dongfangxy.github.io/legacy/" target="_blank" rel="noopener">旧版主页（English Homepage）</a></li>
+        <li><a href="https://scholar.google.com/citations?user=oHzlz50AAAAJ&amp;hl" target="_blank" rel="noopener">Google Scholar</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2 class="footer-title">联系</h2>
+      <p><a href="mailto:cxzhang@jiangnan.edu.cn">cxzhang@jiangnan.edu.cn</a></p>
+      <p><a href="mailto:dongfangxy@163.com">dongfangxy@163.com</a></p>
+    </div>
+  </div>
+  <div class="copyright">Copyright © 航天器系统与空间机器人</div>
+</footer>
+
+<script src="assets/site.js" defer></script>
+</body>
+</html>
+
+</html>
+
