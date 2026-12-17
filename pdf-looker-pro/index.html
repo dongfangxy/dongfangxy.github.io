@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PDF Looker Pro — 从零写起的 PDF 阅读与批注工具</title>
-<meta name="description" content="PDF Looker Pro：自研桌面 PDF 阅读器。连续滚动与页面虚拟化、完整重写 PDF 的页面编辑、11 种标记与图形批注、图章、回复、跨文件夹搜索。开源，MIT。">
+<title>PDF Looker Pro — 从零写起的 PDF 阅读、批注与编辑工具</title>
+<meta name="description" content="PDF Looker Pro：自研桌面 PDF 阅读与批注工具。批注、页面编辑和中文页面文字都写进 PDF；21 种批注、离线 OCR、AcroForm 填写、CMS 签名验证、附件与图层、跨文件夹搜索。开源，MIT。">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234c8dff'/%3E%3Cg fill='%23fff'%3E%3Crect x='9' y='9' width='14' height='2.6' rx='1.3'/%3E%3Crect x='9' y='15' width='14' height='2.6' rx='1.3' opacity='.75'/%3E%3Crect x='9' y='21' width='9' height='2.6' rx='1.3' opacity='.5'/%3E%3C/g%3E%3C/svg%3E">
 <meta name="color-scheme" content="dark">
 <meta property="og:title" content="PDF Looker Pro">
-<meta property="og:description" content="一个从零写起的 PDF 阅读器：打开快、标注能存进文件、页面能改。">
+<meta property="og:description" content="一个从零写起的 PDF 阅读器：打开快、标注能存进文件、页面能改；3.0 起还能离线 OCR、填表、验证签名。">
 <meta property="og:type" content="website">
 <style>
   :root {
@@ -285,6 +285,7 @@
       <a href="#features" data-zh="能力" data-en="Features">能力</a>
       <a href="#inside" data-zh="实现" data-en="Inside">实现</a>
       <a href="#verify" data-zh="验证" data-en="Verification">验证</a>
+      <a href="https://arxiv.org/abs/2612.25222" rel="noopener" data-zh="论文" data-en="Paper">论文</a>
       <a href="https://github.com/dongfangxy/pdf-looker-pro" rel="noopener">GitHub</a>
     </nav>
     <div class="lang" role="group" aria-label="Language">
@@ -298,7 +299,7 @@
   <div class="wrap">
 
     <section class="hero" style="padding-top:78px">
-      <span class="eyebrow"><span class="dot"></span>v2.0.0 · Windows · MIT</span>
+      <span class="eyebrow"><span class="dot"></span>v3.0.0 · Windows · MIT</span>
 
       <h1>
         <span data-zh="从零写起的" data-en="A PDF reader">从零写起的</span><br>
@@ -306,17 +307,17 @@
       </h1>
 
       <p class="lead"
-         data-zh="打开快、标注真的存进文件、页面能改。没有安装程序，不需要联网，也不上传你的文档。"
-         data-en="Opens fast, annotations really go into the file, and pages can be edited. No installer, no network, and your documents never leave the machine.">打开快、标注真的存进文件、页面能改。没有安装程序，不需要联网，也不上传你的文档。</p>
+         data-zh="打开快、标注真的存进文件、页面能改。3.0 起还能离线 OCR 认字、填 AcroForm、验证 CMS 签名。没有安装程序，不需要联网，也不上传你的文档。"
+         data-en="Opens fast, annotations really go into the file, and pages can be edited. Since 3.0 it also reads text offline with OCR, fills AcroForms and verifies CMS signatures. No installer, no network, and your documents never leave the machine.">打开快、标注真的存进文件、页面能改。3.0 起还能离线 OCR 认字、填 AcroForm、验证 CMS 签名。没有安装程序，不需要联网，也不上传你的文档。</p>
 
       <p class="sub"
-         data-zh="连续滚动与页面虚拟化、完整重写 PDF 的页面编辑、11 种标记与图形批注、6 种标准图章、批注回复、注释展平与总括、跨文件夹搜索。界面代码与 PDF 写入器都是自己写的。"
-         data-en="Continuous scrolling with page virtualisation, page editing backed by a whole-document PDF rewrite, eleven markup and shape types, six standard stamps, annotation replies and flattening, and search across folders. The interface and the PDF writer are both written here.">连续滚动与页面虚拟化、完整重写 PDF 的页面编辑、11 种标记与图形批注、6 种标准图章、批注回复、注释展平与总括、跨文件夹搜索。界面代码与 PDF 写入器都是自己写的。</p>
+         data-zh="连续滚动与页面虚拟化；批注、页面编辑和中文页面文字（内嵌字体）都写进 PDF；21 种批注；离线中英文 OCR；表单填写与 CMS 签名验证；附件与图层；跨文件夹搜索。界面、PDF 写入器与字体嵌入都是自己写的。"
+         data-en="Continuous scrolling with page virtualisation; annotations, page edits and Chinese page text (with an embedded font) all written into the PDF; 21 annotation kinds; offline English and Chinese OCR; AcroForm filling and CMS signature verification; attachments and layers; search across folders. The interface, the PDF writer and the font embedding are all written here.">连续滚动与页面虚拟化；批注、页面编辑和中文页面文字（内嵌字体）都写进 PDF；21 种批注；离线中英文 OCR；表单填写与 CMS 签名验证；附件与图层；跨文件夹搜索。界面、PDF 写入器与字体嵌入都是自己写的。</p>
 
       <div class="cta">
-        <a class="btn btn-primary" href="https://github.com/dongfangxy/pdf-looker-pro/releases/download/v2.0.0/PDFLookerPro-portable.exe">
+        <a class="btn btn-primary" href="https://github.com/dongfangxy/pdf-looker-pro/releases/download/v3.0.0/PDFLookerPro-portable.exe">
           <span data-zh="下载便携版" data-en="Download for Windows">下载便携版</span>
-          <span class="k">108 MB</span>
+          <span class="k">129 MB</span>
         </a>
         <a class="btn btn-ghost" href="https://github.com/dongfangxy/pdf-looker-pro">
           <span data-zh="查看源码" data-en="Source code">查看源码</span>
@@ -327,7 +328,7 @@
       <p class="meta">
         <span data-zh="免安装，解压即用" data-en="No installer, just run it">免安装，解压即用</span>
         <span data-zh="Windows 10 及以上" data-en="Windows 10 and later">Windows 10 及以上</span>
-        <span data-zh="2026-10-18 发布" data-en="Released 2026-10-18">2026-10-18 发布</span>
+        <span data-zh="2026-12-08 发布" data-en="Released 2026-12-08">2026-12-08 发布</span>
       </p>
 
       <figure class="shot">
@@ -340,16 +341,16 @@
       </figure>
 
       <div class="stats">
-        <div class="stat"><b>731</b><span data-zh="项浏览器断言" data-en="browser assertions">项浏览器断言</span></div>
-        <div class="stat"><b>28</b><span data-zh="个测试套件" data-en="test suites">个测试套件</span></div>
-        <div class="stat"><b>11</b><span data-zh="种标记与图形批注" data-en="markup and shape types">种标记与图形批注</span></div>
-        <div class="stat"><b>&lt;1&nbsp;MB</b><span data-zh="应用自身代码与素材" data-en="of application code and assets">应用自身代码与素材</span></div>
+        <div class="stat"><b>898</b><span data-zh="项浏览器侧断言" data-en="browser-side assertions">项浏览器侧断言</span></div>
+        <div class="stat"><b>41</b><span data-zh="个结果组" data-en="result groups">个结果组</span></div>
+        <div class="stat"><b>21</b><span data-zh="种批注" data-en="annotation kinds">种批注</span></div>
+        <div class="stat"><b>1.2&nbsp;MB</b><span data-zh="渲染器主包（gzip 335 kB）" data-en="renderer bundle (335 kB gzip)">渲染器主包（gzip 335 kB）</span></div>
       </div>
     </section>
 
     <section id="features">
       <div class="label" data-zh="能力" data-en="Features">能力</div>
-      <h2 data-zh="四块功能，每一块都做到能用" data-en="Four areas, each taken far enough to be useful">四块功能，每一块都做到能用</h2>
+      <h2 data-zh="七块能力，每一块都做到能用" data-en="Seven areas, each taken far enough to be useful">七块能力，每一块都做到能用</h2>
       <p class="intro"
          data-zh="不是功能清单的堆砌：每一块都有对应的实现深度和回归测试，也都在打包后的应用里验证过。"
          data-en="Not a list of checkboxes: each area has real depth behind it, regression tests of its own, and verification against the packaged application.">不是功能清单的堆砌：每一块都有对应的实现深度和回归测试，也都在打包后的应用里验证过。</p>
@@ -360,22 +361,22 @@
           <h3 data-zh="像一个阅读器那样快" data-en="Fast like a reader should be">像一个阅读器那样快</h3>
           <ul>
             <li data-zh-html="<b>连续、单页、对开、连续对开</b>四种视图" data-en-html="<b>Continuous, single-page, facing and facing-continuous</b> views"><b>连续、单页、对开、连续对开</b>四种视图</li>
-            <li data-zh-html="<b>页面虚拟化</b>：只渲染视口附近的页面，两百页和两页一样快" data-en-html="<b>Page virtualisation</b>: only pages near the viewport are drawn, so two hundred open like two"><b>页面虚拟化</b>：只渲染视口附近的页面，两百页和两页一样快</li>
+            <li data-zh-html="<b>页面虚拟化</b>：只渲染视口附近的页面，文档从 24 页增到 200 页，首屏也只多等约 30 ms" data-en-html="<b>Page virtualisation</b>: only pages near the viewport are drawn; going from 24 to 200 pages adds about 30 ms before the first page"><b>页面虚拟化</b>：只渲染视口附近的页面，文档从 24 页增到 200 页，首屏也只多等约 30 ms</li>
             <li data-zh-html="实际大小、适合宽度、适合页面、<b>适合可见区域</b>、缩放到指定比例" data-en-html="Actual size, fit width, fit page, <b>fit visible area</b>, and zoom to a given percentage">实际大小、适合宽度、适合页面、<b>适合可见区域</b>、缩放到指定比例</li>
             <li data-zh-html="<b>放大镜</b>跟随指针，图案直接取自渲染好的页面" data-en-html="A <b>magnifier</b> that follows the pointer, read from the page as rendered"><b>放大镜</b>跟随指针，图案直接取自渲染好的页面</li>
-            <li data-zh-html="<b>打印</b>：页范围、缩放、方向；<b>视图历史</b>用 Alt+← / →" data-en-html="<b>Printing</b> with a page range, scale and orientation; <b>view history</b> on Alt+Left / Right"><b>打印</b>：页范围、缩放、方向；<b>视图历史</b>用 Alt+← / →</li>
+            <li data-zh-html="<b>打印</b>：页范围、缩放、方向；<b>视图历史</b>用 Alt+← / →；本地<b>阅读书签</b>" data-en-html="<b>Printing</b> with a page range, scale and orientation; <b>view history</b> on Alt+Left / Right; local <b>reading bookmarks</b>"><b>打印</b>：页范围、缩放、方向；<b>视图历史</b>用 Alt+← / →；本地<b>阅读书签</b></li>
           </ul>
         </article>
 
         <article class="tier">
-          <div class="tag" data-zh="文档编辑" data-en="Editing">文档编辑</div>
+          <div class="tag" data-zh="页面编辑" data-en="Editing">页面编辑</div>
           <h3 data-zh="真的改这一份文件" data-en="Change the file itself">真的改这一份文件</h3>
           <ul>
+            <li data-zh-html="<b>白底遮盖、页面文字、页面图片</b>写成标准批注（/Square、/FreeText、/Stamp）；保存重开后仍<b>可选、可移、可改、可删</b>，不再叠成改不掉的页面内容" data-en-html="A <b>white cover, page text and a page image</b> are written as standard annotations (/Square, /FreeText, /Stamp); after a save and reopen they can still be <b>selected, moved, edited and deleted</b> instead of becoming page content nobody can remove"><b>白底遮盖、页面文字、页面图片</b>写成标准批注（/Square、/FreeText、/Stamp）；保存重开后仍<b>可选、可移、可改、可删</b>，不再叠成改不掉的页面内容</li>
             <li data-zh-html="<b>整份重写</b>：重建页树、逐对象搬运、重算交叉引用" data-en-html="A <b>whole-document rewrite</b>: page tree rebuilt, every object copied, cross-reference recomputed"><b>整份重写</b>：重建页树、逐对象搬运、重算交叉引用</li>
             <li data-zh-html="旋转、删除、插入、插入空白页、提取、裁剪、<b>页面重排</b>" data-en-html="Rotate, delete, insert, insert blank pages, extract, crop and <b>reorder</b> pages">旋转、删除、插入、插入空白页、提取、裁剪、<b>页面重排</b></li>
-            <li data-zh-html="<b>合并</b>另一份 PDF：引用重新编号，页面按位置插入" data-en-html="<b>Merge</b> another PDF in: references renumbered, pages placed where you want them"><b>合并</b>另一份 PDF：引用重新编号，页面按位置插入</li>
-            <li data-zh-html="新建空白文档；<b>从一张图片</b>生成一份文档" data-en-html="New blank documents, and a document <b>from a single image</b>">新建空白文档；<b>从一张图片</b>生成一份文档</li>
-            <li data-zh-html="批注跟着页面走，页面挪了位置批注也挪" data-en-html="Annotations travel with their pages when pages move">批注跟着页面走，页面挪了位置批注也挪</li>
+            <li data-zh-html="<b>合并</b>另一份 PDF：引用重新编号，页面按位置插入；页面可复制/粘贴，可导出 PNG/JPEG/文本" data-en-html="<b>Merge</b> another PDF in: references renumbered, pages placed where you want them; copy and paste pages; export pages as PNG, JPEG or text"><b>合并</b>另一份 PDF：引用重新编号，页面按位置插入；页面可复制/粘贴，可导出 PNG/JPEG/文本</li>
+            <li data-zh-html="新建空白文档；<b>从一张图片</b>生成一份文档；批注跟着页面走，页面挪了位置批注也挪" data-en-html="New blank documents and a document <b>from a single image</b>; annotations travel with their pages when pages move">新建空白文档；<b>从一张图片</b>生成一份文档；批注跟着页面走，页面挪了位置批注也挪</li>
           </ul>
         </article>
 
@@ -383,11 +384,43 @@
           <div class="tag" data-zh="批注" data-en="Annotating">批注</div>
           <h3 data-zh="写进 PDF，别的阅读器也看得见" data-en="Written into the PDF, visible everywhere">写进 PDF，别的阅读器也看得见</h3>
           <ul>
-            <li data-zh-html="高亮、下划线、删除线、<b>替换文本</b>、手绘、便签、矩形、椭圆、箭头、<b>打字机</b>、<b>对应文本</b>" data-en-html="Highlight, underline, strikeout, <b>replace text</b>, ink, note, rectangle, ellipse, arrow, <b>typewriter</b> and <b>callout</b>">高亮、下划线、删除线、<b>替换文本</b>、手绘、便签、矩形、椭圆、箭头、<b>打字机</b>、<b>对应文本</b></li>
-            <li data-zh-html="<b>6 种标准图章</b>，写成 /Stamp，其他阅读器认得出名字" data-en-html="<b>Six standard stamps</b>, written as /Stamp with the names other readers know"><b>6 种标准图章</b>，写成 /Stamp，其他阅读器认得出名字</li>
-            <li data-zh-html="<b>回复</b>写成 /IRT 批注，是一条真的讨论串" data-en-html="<b>Replies</b> written as /IRT annotations, a real thread rather than a monologue"><b>回复</b>写成 /IRT 批注，是一条真的讨论串</li>
-            <li data-zh-html="每条批注带<b>作者</b>（/T）；<b>展平</b>进页面，或把带批注的页面<b>汇总</b>成一份新文档" data-en-html="A named <b>author</b> on every annotation (/T); <b>flatten</b> into the page, or <b>summarise</b> the annotated pages into a new document">每条批注带<b>作者</b>（/T）；<b>展平</b>进页面，或把带批注的页面<b>汇总</b>成一份新文档</li>
-            <li data-zh-html="<b>高亮表单字段</b>，一眼看出哪里要填（本阅读器不代填）" data-en-html="<b>Form fields highlighted</b> so you can see where a form asks for input (it does not fill them)"><b>高亮表单字段</b>，一眼看出哪里要填（本阅读器不代填）</li>
+            <li data-zh-html="高亮、下划线、删除线、<b>替换文本</b>、手绘、便签、矩形、椭圆、箭头、<b>打字机</b>、<b>对应文本</b>；3.0 再加<b>多边形、折线、云线、自由测量、图片图章</b> —— <b>21 种</b>" data-en-html="Highlight, underline, strikeout, <b>replace text</b>, ink, note, rectangle, ellipse, arrow, <b>typewriter</b> and <b>callout</b>; 3.0 adds <b>polygon, polyline, cloud, free-form measurements and image stamps</b> — <b>21 kinds</b>">高亮、下划线、删除线、<b>替换文本</b>、手绘、便签、矩形、椭圆、箭头、<b>打字机</b>、<b>对应文本</b>；3.0 再加<b>多边形、折线、云线、自由测量、图片图章</b> —— <b>21 种</b></li>
+            <li data-zh-html="<b>6 种标准图章</b>，写成 /Stamp，其他阅读器认得出名字；<b>顶点可编辑</b>的多边形与自由测量" data-en-html="<b>Six standard stamps</b>, written as /Stamp with the names other readers know; polygons and free-form measurements with <b>editable vertices</b>"><b>6 种标准图章</b>，写成 /Stamp，其他阅读器认得出名字；<b>顶点可编辑</b>的多边形与自由测量</li>
+            <li data-zh-html="<b>回复</b>写成 /IRT 批注，是一条真的讨论串；每条批注带<b>作者</b>（/T）" data-en-html="<b>Replies</b> written as /IRT annotations, a real thread rather than a monologue; a named <b>author</b> on every annotation (/T)"><b>回复</b>写成 /IRT 批注，是一条真的讨论串；每条批注带<b>作者</b>（/T）</li>
+            <li data-zh-html="<b>展平</b>进页面，或把带批注的页面<b>汇总</b>成一份新文档" data-en-html="<b>Flatten</b> into the page, or <b>summarise</b> the annotated pages into a new document"><b>展平</b>进页面，或把带批注的页面<b>汇总</b>成一份新文档</li>
+          </ul>
+        </article>
+
+        <article class="tier">
+          <div class="tag" data-zh="中文页面文字 · 3.0" data-en="Chinese page text · 3.0">中文页面文字 · 3.0</div>
+          <h3 data-zh="中文写进页面，用的是真字体" data-en="Chinese on the page, in a real embedded font">中文写进页面，用的是真字体</h3>
+          <ul>
+            <li data-zh-html="页面文字是 <b>Unicode 文本</b>，存在批注的 /Contents 里，不是一张截图" data-en-html="Page text is <b>Unicode text</b> in the annotation's /Contents, not a picture">页面文字是 <b>Unicode 文本</b>，存在批注的 /Contents 里，不是一张截图</li>
+            <li data-zh-html="内嵌 <b>Droid Sans Fallback</b>（Apache-2.0）：Type0 / CIDFontType2、Identity-H 编码、ToUnicode 映射；字形宽度由自写的 TrueType 读取器算出" data-en-html="Embeds <b>Droid Sans Fallback</b> (Apache-2.0): Type0 / CIDFontType2, Identity-H encoding, a ToUnicode map; glyph widths come from a small TrueType reader of our own"><b>Droid Sans Fallback</b>（Apache-2.0）：Type0 / CIDFontType2、Identity-H 编码、ToUnicode 映射；字形宽度由自写的 TrueType 读取器算出</li>
+            <li data-zh-html="第一次含中文的保存多 <b>3.94 MB</b>（整份字体）；之后保存与整文重写都<b>复用</b>，不重复嵌入；没有中文页面文字的文件不带这个字体" data-en-html="The first save with Chinese page text adds <b>3.94 MB</b> (the whole font); later saves and rewrites <b>reuse</b> it; a file without such text carries none of it">第一次含中文的保存多 <b>3.94 MB</b>（整份字体）；之后保存与整文重写都<b>复用</b>，不重复嵌入；没有中文页面文字的文件不带这个字体</li>
+            <li data-zh-html="其他阅读器能解析标准的批注与字体结构；它们自己的 FreeText 编辑体验取决于各自的实现" data-en-html="Other readers can parse the standard annotation and font structures; how well they edit such a FreeText depends on their own implementation">其他阅读器能解析标准的批注与字体结构；它们自己的 FreeText 编辑体验取决于各自的实现</li>
+          </ul>
+        </article>
+
+        <article class="tier">
+          <div class="tag" data-zh="离线 OCR · 3.0" data-en="Offline OCR · 3.0">离线 OCR · 3.0</div>
+          <h3 data-zh="不联网也能认字" data-en="Reads text without a network">不联网也能认字</h3>
+          <ul>
+            <li data-zh-html="选定<b>页范围</b>，识别<b>英文</b>或<b>简体中文 + 英文</b>" data-en-html="Pick a <b>page range</b> and recognise <b>English</b>, or <b>Simplified Chinese and English</b>">选定<b>页范围</b>，识别<b>英文</b>或<b>简体中文 + 英文</b></li>
+            <li data-zh-html="tesseract.js、LSTM WASM 核心与语言模型<b>都随包</b>；识别过程不向任何云端发请求" data-en-html="tesseract.js, the LSTM WASM core and the language models <b>all ship in the package</b>; no request leaves the machine"><b>都随包</b>：tesseract.js、LSTM WASM 核心与语言模型；不向任何云端发请求</li>
+            <li data-zh-html="有进度与逐页<b>置信度</b>；结果可<b>复制</b>、导出为 UTF-8 文本" data-en-html="Progress and per-page <b>confidence</b>; the text can be <b>copied</b> or exported as UTF-8"><b>置信度</b>、进度；结果可<b>复制</b>、导出为 UTF-8 文本</li>
+            <li data-zh-html="<b>只读</b>：OCR 不写回 PDF、不重建原文文字层，识别结果不会改动你的文件" data-en-html="<b>Read-only</b>: OCR does not write into the PDF and does not rebuild the text layer, so a recognition run cannot change your file"><b>只读</b>：不写回 PDF、不重建原文文字层</li>
+          </ul>
+        </article>
+
+        <article class="tier">
+          <div class="tag" data-zh="表单 · 签名 · 附件 · 3.0" data-en="Forms · signatures · files · 3.0">表单 · 签名 · 附件 · 3.0</div>
+          <h3 data-zh="不止看，还能填、能验" data-en="Not only read: fill it, and check it">不止看，还能填、能验</h3>
+          <ul>
+            <li data-zh-html="<b>AcroForm</b> 文本、复选框、单选、下拉、列表字段的填写与重置，生成外观；数据可交换为 <b>JSON / XFDF / FDF</b>" data-en-html="Fill and reset common <b>AcroForm</b> fields — text, checkbox, radio, combo, list — with generated appearances; exchange data as <b>JSON / XFDF / FDF</b>"><b>AcroForm</b> 文本、复选框、单选、下拉、列表字段的填写与重置，生成外观；数据可交换为 <b>JSON / XFDF / FDF</b></li>
+            <li data-zh-html="<b>CMS 签名验证</b>（adbe.pkcs7.detached）：证书信息、ByteRange 覆盖、摘要比对与篡改检测" data-en-html="<b>CMS signature verification</b> (adbe.pkcs7.detached): certificate details, ByteRange coverage, digest comparison and tamper detection"><b>CMS 签名验证</b>（adbe.pkcs7.detached）：证书信息、ByteRange 覆盖、摘要比对与篡改检测</li>
+            <li data-zh-html="只做验证：不建信任链、不查吊销、不能签发 —— 自签证书可以密码学有效但不受信" data-en-html="Verification only: no trusted-root chain, no revocation check, no signing — a self-signed certificate can be cryptographically valid and untrusted at once">只做验证：不建信任链、不查吊销、不能签发 —— 自签证书可以密码学有效但不受信</li>
+            <li data-zh-html="<b>附件</b>（嵌入文件，可添加/替换/删除/导出）、<b>可选内容图层</b>、<b>文档属性</b>、另存为" data-en-html="<b>Attachments</b> (embedded files: add, replace, delete, export), <b>optional-content layers</b>, <b>document properties</b> and Save As"><b>附件</b>（嵌入文件，可添加/替换/删除/导出）、<b>可选内容图层</b>、<b>文档属性</b>、另存为</li>
           </ul>
         </article>
 
@@ -408,8 +441,8 @@
       <div class="label" data-zh="实现" data-en="Inside">实现</div>
       <h2 data-zh="PDF 写入器是自己写的" data-en="The PDF writer is written here">PDF 写入器是自己写的</h2>
       <p class="intro"
-         data-zh="阅读交给 pdf.js（Apache-2.0），外壳是 Electron。但「把批注写进文件」和「改页面」这两件事，没有现成组件能用，是从字节开始实现的。"
-         data-en="Rendering is pdf.js (Apache-2.0) and the shell is Electron. Writing annotations into the file, and editing pages, had no ready-made component: both are implemented from the bytes up.">阅读交给 pdf.js（Apache-2.0），外壳是 Electron。但「把批注写进文件」和「改页面」这两件事，没有现成组件能用，是从字节开始实现的。</p>
+         data-zh="阅读交给 pdf.js（Apache-2.0），外壳是 Electron。3.0 起 OCR 交给 tesseract.js，签名验证交给 pkijs / asn1js —— 都是现成的开源库。但「把批注写进文件」「改页面」「把中文字体嵌进批注」没有现成组件可用，是从字节开始实现的。"
+         data-en="Rendering is pdf.js (Apache-2.0) and the shell is Electron. Since 3.0, OCR runs on tesseract.js and signature verification on pkijs / asn1js — off-the-shelf open-source libraries. Writing annotations into the file, editing pages and embedding a Chinese font into an annotation had no ready-made component: all three are implemented from the bytes up.">阅读交给 pdf.js（Apache-2.0），外壳是 Electron。3.0 起 OCR 交给 tesseract.js，签名验证交给 pkijs / asn1js —— 都是现成的开源库。但「把批注写进文件」「改页面」「把中文字体嵌进批注」没有现成组件可用，是从字节开始实现的。</p>
 
       <div class="deep-grid">
         <div class="panel">
@@ -438,6 +471,22 @@ endobj
 <span class="c">// every reference inside the incoming document is renumbered,</span>
 <span class="c">// or it would point at whatever the host keeps at that number</span></code></pre>
         </div>
+
+        <div class="panel wide">
+          <h3 data-zh="3.0：中文字体也是写进去的" data-en="3.0: the Chinese font is written in too">3.0：中文字体也是写进去的</h3>
+          <p data-zh="中文页面文字用内嵌的 Droid Sans Fallback 绘制：Type0 字体、CIDFontType2 后代、Identity-H 编码、ToUnicode 映射；整份字体只加一次，之后由文档目录里的 /PLPUnicodeFont 复用。下面是从一份真实保存的文件里摘出的对象。"
+             data-en="Chinese page text is drawn with an embedded Droid Sans Fallback: a Type0 font with a CIDFontType2 descendant, Identity-H encoding and a ToUnicode map. The whole font is appended once and reused afterwards through /PLPUnicodeFont in the document catalogue. These are objects from a file the application actually saved.">中文页面文字用内嵌的 Droid Sans Fallback 绘制：Type0 字体、CIDFontType2 后代、Identity-H 编码、ToUnicode 映射；整份字体只加一次，之后由文档目录里的 /PLPUnicodeFont 复用。下面是从一份真实保存的文件里摘出的对象。</p>
+          <pre><span class="c">% first save with Chinese page text: the font is appended once</span>
+<span class="n">63</span> <span class="n">0</span> obj
+&lt;&lt; /Type /Font /Subtype /Type0 /BaseFont /DroidSansFallback
+   /Encoding /Identity-H /DescendantFonts [<span class="n">71</span> <span class="n">0</span> R] /ToUnicode <span class="n">74</span> <span class="n">0</span> R &gt;&gt;
+endobj
+<span class="n">1</span> <span class="n">0</span> obj
+&lt;&lt; /Type /Catalog /Pages <span class="n">2</span> <span class="n">0</span> R /Outlines <span class="n">52</span> <span class="n">0</span> R /PageMode <span class="k">/UseOutlines</span>
+   /PLPUnicodeFont <span class="n">63</span> <span class="n">0</span> R &gt;&gt;
+endobj
+<span class="c">% later saves and rewrites point at object 63 again instead of re-embedding 3.94 MB</span></pre>
+        </div>
       </div>
     </section>
 
@@ -449,13 +498,17 @@ endobj
          data-en="Shipping a feature is not done until it builds, is exercised in a real browser, and is exercised again in the packaged application. That routine has caught defects nothing else would have.">功能写完不算完：构建要过，浏览器里要真的点一遍，打包后的应用里还要再点一遍。这套流程抓出过不少只有真跑一遍才会现形的问题。</p>
 
       <div class="check-list">
-        <div class="check"><span class="ok">✓</span><span><code>npm test</code> <span class="note" data-zh="— 28 个套件、731 项断言，0 失败" data-en="— 28 suites, 731 assertions, 0 failures">— 28 个套件、731 项断言，0 失败</span></span></div>
-        <div class="check"><span class="ok">✓</span><span><code>npm run test:desktop</code> <span class="note" data-zh="— 打包后的应用里 26 + 21 + 8 项断言" data-en="— 26 + 21 + 8 assertions against the packaged application">— 打包后的应用里 26 + 21 + 8 项断言</span></span></div>
+        <div class="check"><span class="ok">✓</span><span><code>npm test</code> <span class="note" data-zh="— 41 个结果组、898 项断言、0 失败，另有 29 项桌面 IPC 检查（不给可选加密样本时 885 项）" data-en="— 41 result groups, 898 assertions, 0 failures, plus 29 desktop IPC checks (885 without the optional encrypted sample)">— 41 个结果组、898 项断言、0 失败，另有 29 项桌面 IPC 检查（不给可选加密样本时 885 项）</span></span></div>
+        <div class="check"><span class="ok">✓</span><span><code>npm run test:desktop</code> <span class="note" data-zh="— 打包后的应用里 28 + 24 + 8 = 60 项断言" data-en="— 28 + 24 + 8 = 60 assertions against the packaged application">— 打包后的应用里 28 + 24 + 8 = 60 项断言</span></span></div>
         <div class="check"><span class="ok">✓</span><span><code>npm run build</code> <span class="note" data-zh="— 类型检查与构建，CI 里每次都跑" data-en="— type-check and build, on every push">— 类型检查与构建，CI 里每次都跑</span></span></div>
         <div class="check"><span class="ok">✓</span><span><span class="note"
-          data-zh="保存 → 重开 → 点选 → 连存两次 → 删一条 → 存 → 重开，这条链有专门的回归测试：它对应的正是「批注存进去以后删不掉」那类缺陷。"
-          data-en="Save → reopen → select → save twice more → delete one → save → reopen has a regression test of its own, because that chain is exactly where a saved annotation once became impossible to remove.">保存 → 重开 → 点选 → 连存两次 → 删一条 → 存 → 重开，这条链有专门的回归测试：它对应的正是「批注存进去以后删不掉」那类缺陷。</span></span></div>
+          data-zh="保存 → 重开 → 点选 → 连存两次 → 删一条 → 存 → 重开，这条链有专门的回归测试：它对应的正是「批注存进去以后删不掉」那类缺陷。3.0 的新套件也按行为断言：页面装饰保存重开后仍可选可删、OCR 全程无外部请求、签名范围内改一个字节必须报摘要不匹配。"
+          data-en="Save → reopen → select → save twice more → delete one → save → reopen has a regression test of its own, because that chain is exactly where a saved annotation once became impossible to remove. The 3.0 suites assert behaviour the same way: a page decoration stays selectable and deletable after a save and reopen, OCR makes no external request, and flipping one byte inside the signed range must be reported as a digest mismatch.">保存 → 重开 → 点选 → 连存两次 → 删一条 → 存 → 重开，这条链有专门的回归测试：它对应的正是「批注存进去以后删不掉」那类缺陷。3.0 的新套件也按行为断言：页面装饰保存重开后仍可选可删、OCR 全程无外部请求、签名范围内改一个字节必须报摘要不匹配。</span></span></div>
       </div>
+
+      <p class="intro" style="margin-top:22px"
+         data-zh-html="方法与验证写成了论文：<a href=&quot;https://arxiv.org/abs/2612.25222&quot;>arXiv:2612.25222</a>（第一版对应 2.0；为 3.0 修订的第二版已提交、待公告，稿子在仓库的 <code>paper/main.pdf</code>）。"
+         data-en-html="The method and verification are written up as a paper: <a href=&quot;https://arxiv.org/abs/2612.25222&quot;>arXiv:2612.25222</a> (v1 covers 2.0; the v2 revised for 3.0 is submitted and awaiting announcement; the manuscript is in the repository at <code>paper/main.pdf</code>).">方法与验证写成了论文：<a href="https://arxiv.org/abs/2612.25222">arXiv:2612.25222</a>（第一版对应 2.0；为 3.0 修订的第二版已提交、待公告，稿子在仓库的 <code>paper/main.pdf</code>）。</p>
     </section>
 
     <section id="limits">
@@ -467,11 +520,12 @@ endobj
 
       <ul class="limits">
         <li data-zh-html="<b>只有 Windows 便携版</b>，没有安装程序，也没有代码签名 —— 首次运行会被 SmartScreen 拦一下。" data-en-html="<b>Windows portable build only</b>: no installer and no code signing, so SmartScreen warns once."><b>只有 Windows 便携版</b>，没有安装程序，也没有代码签名 —— 首次运行会被 SmartScreen 拦一下。</li>
-        <li data-zh-html="<b>加密的 PDF 不能写</b>，可以打开看，但保存批注会被拒绝。" data-en-html="<b>Encrypted PDFs cannot be written</b>: they open, but saving annotations is refused."><b>加密的 PDF 不能写</b>，可以打开看，但保存批注会被拒绝。</li>
+        <li data-zh-html="<b>加密的 PDF 不能直接写</b>：可以打开看、可以导出<b>图像化未加密副本</b>（逐页 JPEG，不保留文字层、表单、链接、书签或附件），不会覆盖原加密文件。" data-en-html="<b>Encrypted PDFs cannot be written in place</b>: they open for reading, and an <b>image-only unencrypted copy</b> can be exported (JPEG pages; no text layer, forms, links, bookmarks or attachments). The encrypted original is never overwritten."><b>加密的 PDF 不能直接写</b>：可以打开看、可以导出<b>图像化未加密副本</b>（逐页 JPEG，不保留文字层、表单、链接、书签或附件），不会覆盖原加密文件。</li>
         <li data-zh-html="<b>反复保存会让文件变大</b>：增量更新不重写全文，被替换的对象留成孤儿。" data-en-html="<b>Repeated saves grow the file</b>: an incremental update never rewrites the whole document, so replaced objects stay behind as orphans."><b>反复保存会让文件变大</b>：增量更新不重写全文，被替换的对象留成孤儿。</li>
-        <li data-zh-html="<b>展平不能编码非 Latin-1 文字</b>，因为嵌入的是 Helvetica。中文批注展平后可能变成问号。" data-en-html="<b>Flattening cannot encode text outside Latin-1</b>, because the embedded font is Helvetica."><b>展平不能编码非 Latin-1 文字</b>，因为嵌入的是 Helvetica。中文批注展平后可能变成问号。</li>
-        <li data-zh-html="<b>表单字段只能高亮、不能填写</b>；没有 OCR、没有数字签名。" data-en-html="<b>Form fields are highlighted but not fillable</b>; there is no OCR and no digital signatures."><b>表单字段只能高亮、不能填写</b>；没有 OCR、没有数字签名。</li>
-        <li data-zh-html="<b>108 MB 的下载体积</b>几乎全是 Electron 运行时；应用自身代码和素材不到 1 MB。瘦身仍在路线图上。" data-en-html="The <b>108 MB download</b> is almost entirely the Electron runtime; the application's own code and assets come to under 1 MB. Shrinking it is still on the roadmap."><b>108 MB 的下载体积</b>几乎全是 Electron 运行时；应用自身代码和素材不到 1 MB。瘦身仍在路线图上。</li>
+        <li data-zh-html="<b>展平不能用嵌入的中文字体</b>：展平的外观文字仍是 Helvetica，中文或希腊文批注展平后会变成占位符；中文页面文字的内嵌字体只用于页面文字，尚未接入展平路径。" data-en-html="<b>Flattening does not use the embedded Chinese font</b>: appearance text is still Helvetica, so flattened Chinese or Greek annotation text renders as placeholders; the embedded font serves page text only and is not wired into flattening yet."><b>展平不能用嵌入的中文字体</b>：展平的外观文字仍是 Helvetica，中文或希腊文批注展平后会变成占位符；中文页面文字的内嵌字体只用于页面文字，尚未接入展平路径。</li>
+        <li data-zh-html="<b>表单、OCR、签名都有边界</b>：表单只覆盖常见 AcroForm 字段，不支持 XFA 与 JavaScript 动作；OCR 文本不写回 PDF 文字层；签名只验证（不签发、不建信任链、不查 CRL/OCSP 吊销）。" data-en-html="<b>Forms, OCR and signatures are bounded</b>: forms cover common AcroForm fields, not XFA or JavaScript actions; OCR text is not written back into the PDF text layer; signatures are verified only (no signing, no trusted-root chain, no CRL/OCSP revocation checks)."><b>表单、OCR、签名都有边界</b>：表单只覆盖常见 AcroForm 字段，不支持 XFA 与 JavaScript 动作；OCR 文本不写回 PDF 文字层；签名只验证（不签发、不建信任链、不查 CRL/OCSP 吊销）。</li>
+        <li data-zh-html="<b>白底遮盖只是视觉遮盖，不是脱敏</b>：它不删除下面的文字、矢量或图片；页面文字存在批注的 /Contents 里，不属于原页面正文的选择/搜索层；旧版 PLPE 压平的页面装饰无法自动还原成批注。" data-en-html="<b>A white cover is a visual mask, not redaction</b>: it does not remove the text, vectors or images underneath. Page text lives in the annotation's /Contents, not in the page's own selection/search layer; decorations flattened by the old PLPE mechanism cannot be turned back into annotations."><b>白底遮盖只是视觉遮盖，不是脱敏</b>：它不删除下面的文字、矢量或图片；页面文字存在批注的 /Contents 里，不属于原页面正文的选择/搜索层；旧版 PLPE 压平的页面装饰无法自动还原成批注。</li>
+        <li data-zh-html="<b>129 MB 的下载体积</b>：大部分是 Electron 运行时；随包 OCR 模型、worker 与 WASM 核心约 23 MB（未压缩，压缩后约增 11 MB）；渲染器主包 1.2 MB（gzip 335 kB）。3.94 MB 的中文字体只在含中文页面文字的文档里，不在安装包里。瘦身仍在路线图上。" data-en-html="The <b>129 MB download</b> is mostly the Electron runtime; the OCR models, worker and WASM core add about 23 MB uncompressed (roughly 11 MB compressed), and the renderer bundle is 1.2 MB (335 kB gzip). The 3.94 MB Chinese font travels inside documents that use it, not in the package. Shrinking it is still on the roadmap."><b>129 MB 的下载体积</b>：大部分是 Electron 运行时；随包 OCR 模型、worker 与 WASM 核心约 23 MB（未压缩，压缩后约增 11 MB）；渲染器主包 1.2 MB（gzip 335 kB）。3.94 MB 的中文字体只在含中文页面文字的文档里，不在安装包里。瘦身仍在路线图上。</li>
       </ul>
     </section>
 
@@ -481,12 +535,16 @@ endobj
         <p data-zh="解压即用，不需要注册，不上传任何文件。源码是 MIT，欢迎拿去改。"
            data-en="Unzip and run. No account, no uploads. The source is MIT, so fork it and change it.">解压即用，不需要注册，不上传任何文件。源码是 MIT，欢迎拿去改。</p>
         <div class="cta">
-          <a class="btn btn-primary" href="https://github.com/dongfangxy/pdf-looker-pro/releases/download/v2.0.0/PDFLookerPro-portable.exe">
-            <span data-zh="下载 PDF Looker Pro 2.0.0" data-en="Download PDF Looker Pro 2.0.0">下载 PDF Looker Pro 2.0.0</span>
-            <span class="k">108 MB</span>
+          <a class="btn btn-primary" href="https://github.com/dongfangxy/pdf-looker-pro/releases/download/v3.0.0/PDFLookerPro-portable.exe">
+            <span data-zh="下载 PDF Looker Pro 3.0.0" data-en="Download PDF Looker Pro 3.0.0">下载 PDF Looker Pro 3.0.0</span>
+            <span class="k">129 MB</span>
           </a>
-          <a class="btn btn-ghost" href="https://github.com/dongfangxy/pdf-looker-pro/releases/tag/v2.0.0">
+          <a class="btn btn-ghost" href="https://github.com/dongfangxy/pdf-looker-pro/releases/tag/v3.0.0">
             <span data-zh="发布说明" data-en="Release notes">发布说明</span>
+          </a>
+          <a class="btn btn-ghost" href="https://arxiv.org/abs/2612.25222">
+            <span data-zh="论文" data-en="Paper">论文</span>
+            <span class="k">arXiv:2612.25222</span>
           </a>
         </div>
       </div>
@@ -502,6 +560,7 @@ endobj
     <span class="spacer"></span>
     <a href="https://github.com/dongfangxy/pdf-looker-pro" rel="noopener">GitHub</a>
     <a href="https://github.com/dongfangxy/pdf-looker-pro/blob/main/CHANGELOG.md" rel="noopener" data-zh="更新记录" data-en="Changelog">更新记录</a>
+    <a href="https://arxiv.org/abs/2612.25222" rel="noopener">arXiv:2612.25222</a>
     <a href="/" data-zh="返回主页" data-en="Home">返回主页</a>
   </div>
 </footer>
