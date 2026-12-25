@@ -138,6 +138,12 @@ section, [id] { scroll-margin-top: 64px; }
 }
 .n_list li > a:hover { color: var(--navy); }
 .n_list .note { display: block; color: var(--light); font-size: 12px; margin-top: 2px; padding-left: 12px; overflow-wrap: anywhere; }
+.n_list .authors {
+  display: block; font-size: 12.5px; color: #4d5a67; line-height: 1.7;
+  margin-top: 3px; padding-left: 12px; overflow-wrap: anywhere;
+}
+.n_list .authors strong { color: var(--navy); font-weight: 600; }
+.legend-note { font-size: 12.5px; color: #687583; margin-top: 6px; }
 .n_list .note em { font-style: italic; color: #5d6b79; }
 .n_list .date { color: var(--orange-text); font-size: 13px; flex: none; font-variant-numeric: tabular-nums; font-family: Arial, sans-serif; }
 .n_list li:target { background: #fff7e6; outline: 3px solid #fff7e6; scroll-margin-top: 64px; }
