@@ -16,6 +16,27 @@
     });
   }
 
+  var menu = document.querySelector(".i-menu");
+  if (menu) {
+    var stuck = false;
+    var menuTop = 0;
+    var measureMenu = function () {
+      menuTop = menu.getBoundingClientRect().top + window.pageYOffset;
+    };
+    var updateMenu = function () {
+      var next = window.pageYOffset > menuTop + 0.5;
+      if (next !== stuck) {
+        stuck = next;
+        menu.classList.toggle("is-stuck", stuck);
+      }
+    };
+    measureMenu();
+    updateMenu();
+    window.addEventListener("load", function () { measureMenu(); updateMenu(); });
+    window.addEventListener("resize", function () { measureMenu(); updateMenu(); }, { passive: true });
+    window.addEventListener("scroll", updateMenu, { passive: true });
+  }
+
   var banner = document.querySelector(".ibanner");
   if (!banner) return;
 
